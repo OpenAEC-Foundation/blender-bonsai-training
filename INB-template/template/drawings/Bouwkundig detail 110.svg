@@ -1,0 +1,100 @@
+<svg baseProfile="full" data-scale="1:100" height="500.0mm" id="root" version="1.1" viewBox="0 0 499.99999999999994 500.0" width="499.99999999999994mm" xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:ifc="http://www.ifcopenshell.org/ns" xmlns:xlink="http://www.w3.org/1999/xlink"><defs />    <g ifc:name="Elevation Bouwkundig detail 1:10" class="section" ifc:plane="[[1.000000,0.000000,0.000000,0.000000],[0.000000,1.000000,0.000000,0.000000],[0.000000,0.000000,1.000000,0.000000],[0.000000,0.000000,0.000000,1.000000]]" ifc:matrix3="[[10.000000,0.000000,727.790436],[0.000000,10.000000,259.384284],[0.000000,0.000000,1.000000]]">
+        <g id="product-63aaf256-590a-4984-9f77-0772b0de19bb" class="IfcWall material-NEN471metselwerkbaksteen projection" ifc:name="Wall" ifc:guid="1Zgl9MMGf9X9zt1tAmtXcx">
+            <path d="M326.326,206.826 L316.326,206.826"/>
+            <path d="M326.326,205.926 L326.326,206.826"/>
+            <path d="M316.326,205.926 L326.326,205.926"/>
+            <path d="M316.326,206.826 L316.326,205.926"/>
+        </g>
+        <g id="product-c42269b9-1b74-45eb-a409-54630889327e" class="IfcWall material-null projection" ifc:name="Untyped" ifc:guid="348ccv6tH5wwG9L6C8YJ9_">
+            <path d="M448.546,53.4256 L448.546,59.4256"/>
+            <path d="M444.546,53.4256 L448.546,53.4256"/>
+            <path d="M444.546,59.4256 L444.546,53.4256"/>
+            <path d="M448.546,59.4256 L444.546,59.4256"/>
+        </g>
+        <g id="product-e1b9fada-c888-4666-95f4-e6c578bf9923" class="IfcSlab material-enkelewandvloerafwerking projection" ifc:name="Slab" ifc:guid="3XkVhQo8X6PfNqviLulvaZ">
+            <path d="M341.317,247.326 L341.317,245.326"/>
+            <path d="M351.317,247.326 L341.317,247.326"/>
+            <path d="M351.317,245.326 L351.317,247.326"/>
+            <path d="M341.317,245.326 L351.317,245.326"/>
+        </g>
+        <g id="product-29710b09-4a78-4909-9592-9622fd25e689" class="IfcSlab material-gewapendbetonprefab projection" ifc:name="Slab" ifc:guid="0fSGi9IdX92PMIbYBz9UQ9">
+            <path d="M341.326,225.326 L341.326,223.326"/>
+            <path d="M351.326,225.326 L341.326,225.326"/>
+            <path d="M351.326,223.326 L351.326,225.326"/>
+            <path d="M341.326,223.326 L351.326,223.326"/>
+        </g>
+        <g id="product-76bb8afe-41fc-4f5d-b69a-9626babb4b23" class="IfcSlab material-isolatiePUR projection" ifc:name="Slab" ifc:guid="1skuh_GVnFNRQQbYQwkqiZ">
+            <path d="M341.326,241.826 L341.326,239.826"/>
+            <path d="M351.326,241.826 L341.326,241.826"/>
+            <path d="M351.326,239.826 L351.326,241.826"/>
+            <path d="M341.326,239.826 L351.326,239.826"/>
+        </g>
+        <g id="product-961ada73-949d-4b1c-9185-cd81b85f584f" class="IfcSlab material-isolatieEPS projection" ifc:name="Slab" ifc:guid="2M6jfpb9rB7965pO6uNrXF">
+            <path d="M341.326,234.326 L341.326,236.326"/>
+            <path d="M351.326,234.326 L341.326,234.326"/>
+            <path d="M351.326,236.326 L351.326,234.326"/>
+            <path d="M341.326,236.326 L351.326,236.326"/>
+        </g>
+        <g id="product-322dac67-2f56-4f01-8008-e182b39d0b02" class="IfcSlab material-NEN476gewapendbetonprefab projection" ifc:name="Slab" ifc:guid="0oBQndBrPF0O08uOApdGi2">
+            <path d="M341.326,214.326 L341.326,212.326"/>
+            <path d="M351.326,214.326 L341.326,214.326"/>
+            <path d="M351.326,212.326 L351.326,214.326"/>
+            <path d="M341.326,212.326 L351.326,212.326"/>
+        </g>
+        <g id="product-32c512a7-2d55-4ebb-b5e9-79f6ed7424af" class="IfcWall material-metselwerkbaksteenrood projection" ifc:name="Wall" ifc:guid="0onHAdBLLEkxNfUVRjT2Il">
+            <path d="M326.326,224.826 L316.326,224.826"/>
+            <path d="M326.326,223.826 L326.326,224.826"/>
+            <path d="M316.326,223.826 L326.326,223.826"/>
+            <path d="M316.326,224.826 L316.326,223.826"/>
+        </g>
+        <g id="product-be2a8dad-8543-4c10-bd69-8a9dae5619a7" class="IfcWall material-isolatie projection" ifc:name="Wall" ifc:guid="2_AesjXKDC4BrfYfskLXcd">
+            <path d="M326.326,220.326 L316.326,220.326"/>
+            <path d="M326.326,219.326 L326.326,220.326"/>
+            <path d="M316.326,219.326 L326.326,219.326"/>
+            <path d="M316.326,220.326 L316.326,219.326"/>
+        </g>
+        <g id="product-af69c895-e628-4195-81e4-1ee733e86244" class="IfcSlab material-isolatie projection" ifc:name="Slab" ifc:guid="2lQSYLvYX1bO7a7kSpw694">
+            <path d="M341.326,228.826 L341.326,230.826"/>
+            <path d="M351.326,228.826 L341.326,228.826"/>
+            <path d="M351.326,230.826 L351.326,228.826"/>
+            <path d="M341.326,230.826 L351.326,230.826"/>
+        </g>
+        <g id="product-f301f840-6e1f-400b-8865-892050ce260a" class="IfcWall material-naaldhoutvurenCLT projection" ifc:name="Wall" ifc:guid="3p0VX0RXz02uXbYI1GpYOA">
+            <path d="M326.326,215.826 L316.326,215.826"/>
+            <path d="M326.326,214.426 L326.326,215.826"/>
+            <path d="M316.326,214.426 L326.326,214.426"/>
+            <path d="M316.326,215.826 L316.326,214.426"/>
+        </g>
+        <g id="product-58def3be-8727-43c7-acff-de8a2a21983e" class="IfcWall material-naaldhoutvurenCLT projection" ifc:name="Wall" ifc:guid="1OtlE_XoT3nwp$teeg8PW_">
+            <path d="M326.326,211.326 L316.326,211.326"/>
+            <path d="M326.326,210.126 L326.326,211.326"/>
+            <path d="M316.326,210.126 L326.326,210.126"/>
+            <path d="M316.326,211.326 L316.326,210.126"/>
+        </g>
+        <g id="product-985e514e-7ac7-4e39-8405-6467606174d8" class="IfcSlab material-naaldhoutvurenCLT projection" ifc:name="Slab" ifc:guid="2ONb5EUiTEEOG5P6TWONJO">
+            <path d="M341.326,206.826 L341.326,208.826"/>
+            <path d="M351.326,206.826 L341.326,206.826"/>
+            <path d="M351.326,208.826 L351.326,206.826"/>
+            <path d="M341.326,208.826 L351.326,208.826"/>
+        </g>
+        <g id="product-dc82dd1c-6136-455e-b6e3-6eed39e414b9" class="IfcSlab material-ongewapendbeton projection" ifc:name="Slab" ifc:guid="3SWjqSOJP5NhRZRkqvv1Iv">
+            <path d="M341.326,219.826 L341.326,217.826"/>
+            <path d="M351.326,219.826 L341.326,219.826"/>
+            <path d="M351.326,217.826 L351.326,219.826"/>
+            <path d="M341.326,217.826 L351.326,217.826"/>
+        </g>
+        <g id="product-d8112f79-0248-44a8-9a89-28a0ca7a3ca6" class="IfcSlab material-naaldhoutvurenCLT projection" ifc:name="Slab" ifc:guid="3O4Izv0aX4g9g9AA3AUZoc">
+            <path d="M341.326,201.326 L341.326,203.326"/>
+            <path d="M351.326,201.326 L341.326,201.326"/>
+            <path d="M351.326,203.326 L351.326,201.326"/>
+            <path d="M341.326,203.326 L351.326,203.326"/>
+        </g>
+        <g id="product-64b012bb-ec22-4ba2-8ddb-1920a00125f2" class="IfcWall material-naaldhoutvurenCLT projection" ifc:name="Wall" ifc:guid="1ai1Axx29BeetR6I2W0INo">
+            <path d="M326.326,202.326 L316.326,202.326"/>
+            <path d="M326.326,201.826 L326.326,202.326"/>
+            <path d="M316.326,201.826 L326.326,201.826"/>
+            <path d="M316.326,202.326 L316.326,201.826"/>
+        </g>
+    <g ifc:guid="3zuuPi5DzFRO8_qW0VLaSR" ifc:name="Ruimte" class="IfcSpace material-null cut"><path d="M377.9421615600586,141.6188621520996 L377.9421615600586,151.61887168884277 L377.9421615600586,156.61887168884277 L382.9421615600586,156.61887168884277 L392.9421615600586,156.6188621520996 L392.9421615600586,146.6188621520996 L392.9421615600586,141.6188621520996 L382.9421615600586,141.6188621520996 Z"/></g><g class="material-NEN471metselwerkbaksteen 1Zgl9MMGf9X9zt1tAmtXcx cut IfcWall"><path d="M321.65943145751953,206.82557106018066 L326.3261032104492,206.82557106018066 L326.3261032104492,206.34557247161865 L326.3261032104492,205.92556953430176 L320.9927749633789,205.92556953430176 L316.32610321044916,205.92556953430176 L316.32610321044916,206.40557289123535 L316.32610321044916,206.82557106018066 Z"/></g><g class="348ccv6tH5wwG9L6C8YJ9_ material-null cut IfcWall"><path d="M448.5456848144531,56.2255859375 L448.5456848144531,53.425559997558594 L446.412353515625,53.425559997558594 L444.5456886291504,53.425559997558594 L444.5456886291504,56.62559509277344 L444.5456886291504,59.425621032714844 L446.6790199279785,59.425621032714844 L448.5456848144531,59.425621032714844 Z"/></g><g class="IfcWall cut material-naaldhoutvurenCLT 1OtlE_XoT3nwp$teeg8PW_ 3p0VX0RXz02uXbYI1GpYOA 1ai1Axx29BeetR6I2W0INo"><path d="M326.3261032104492,202.3255729675293 L326.3261032104492,202.05890655517578 L326.3261032104492,201.82557106018066 L320.9927749633789,201.82557106018066 L316.32610321044916,201.82557106018066 L316.32610321044916,202.09223747253418 L316.32610321044916,202.3255729675293 L321.65943145751953,202.3255729675293 Z"/></g><g class="IfcWall cut material-naaldhoutvurenCLT 1OtlE_XoT3nwp$teeg8PW_ 3p0VX0RXz02uXbYI1GpYOA 1ai1Axx29BeetR6I2W0INo"><path d="M326.3261032104492,210.68556785583496 L326.3261032104492,210.1255702972412 L320.9927749633789,210.1255702972412 L316.32610321044916,210.1255702972412 L316.32610321044916,210.7655668258667 L316.32610321044916,211.32556915283203 L321.65943145751953,211.32556915283203 L326.3261032104492,211.32556915283203 Z"/></g><g class="IfcWall cut material-naaldhoutvurenCLT 1OtlE_XoT3nwp$teeg8PW_ 3p0VX0RXz02uXbYI1GpYOA 1ai1Axx29BeetR6I2W0INo"><path d="M326.3261032104492,215.07890701293945 L326.3261032104492,214.42557334899902 L320.9927749633789,214.42557334899902 L316.32610321044916,214.42557334899902 L316.32610321044916,215.17223834991455 L316.32610321044916,215.82557201385498 L321.65943145751953,215.82557201385498 L326.3261032104492,215.82557201385498 Z"/></g><g class="0onHAdBLLEkxNfUVRjT2Il cut IfcWall material-metselwerkbaksteenrood"><path d="M321.65943145751953,224.8255729675293 L326.3261032104492,224.8255729675293 L326.3261032104492,224.29224014282227 L326.3261032104492,223.8255739212036 L320.9927749633789,223.8255739212036 L316.32610321044916,223.8255739212036 L316.32610321044916,224.35890674591064 L316.32610321044916,224.8255729675293 Z"/></g><g class="material-isolatie cut IfcWall 2_AesjXKDC4BrfYfskLXcd"><path d="M321.65943145751953,220.32557010650635 L326.3261032104492,220.32557010650635 L326.3261032104492,219.79223728179932 L326.3261032104492,219.32557106018066 L320.9927749633789,219.32557106018066 L316.32610321044916,219.32557106018066 L316.32610321044916,219.8589038848877 L316.32610321044916,220.32557010650635 Z"/></g><path d="M377.9421615600586,141.6188621520996 L377.9421615600586,151.61887168884277 L377.9421615600586,156.61887168884277 L382.9421615600586,156.61887168884277 L392.9421615600586,156.6188621520996 L392.9421615600586,146.6188621520996 L392.9421615600586,141.6188621520996 L382.9421615600586,141.6188621520996 Z" class="IfcSpace material-null"/></g>
+  <defs/>
+</svg>

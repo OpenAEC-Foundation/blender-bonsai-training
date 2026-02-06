@@ -1,0 +1,244 @@
+[
+    {
+        "name": "testing clashing",
+        "mode": "intersection",
+        "a": [
+            {
+                "file": "C:\\Users\\Gebruiker\\Downloads\\B_A376_DHHB_D3.ifc",
+                "selector": "IfcWindow",
+                "mode": "i"
+            }
+        ],
+        "b": [
+            {
+                "file": "C:\\Users\\Gebruiker\\Downloads\\B_A376_DHHB_D3.ifc",
+                "selector": "IfcWall, IfcSlab",
+                "mode": "i"
+            }
+        ],
+        "tolerance": 0.0020000000949949026,
+        "check_all": false,
+        "clashes": {
+            "0BHWhO5117VRXo0GqVoHhH-1gHdqwaMb49A7_LDugCNvJ": {
+                "a_global_id": "0BHWhO5117VRXo0GqVoHhH",
+                "b_global_id": "1gHdqwaMb49A7_LDugCNvJ",
+                "a_ifc_class": "IfcWallStandardCase",
+                "b_ifc_class": "IfcWindow",
+                "a_name": "Basic Wall:21_WA_metselwerk Terca Belcanto 210mm_gen_ad:5420611",
+                "b_name": "WI_subvak:glas 2:5806568",
+                "type": "pierce",
+                "p1": [
+                    73.61186149578317,
+                    62.8896432338681,
+                    17.905999999999988
+                ],
+                "p2": [
+                    73.61288046592843,
+                    62.89041135430964,
+                    17.175
+                ],
+                "distance": 0.02400000000000091
+            },
+            "1mX4uEd$n4B8FjrAIzjuTI-1gHdqwaMb49A7_LDugCNvd": {
+                "a_global_id": "1mX4uEd$n4B8FjrAIzjuTI",
+                "b_global_id": "1gHdqwaMb49A7_LDugCNvd",
+                "a_ifc_class": "IfcWallStandardCase",
+                "b_ifc_class": "IfcWindow",
+                "a_name": "Basic Wall:21_WA_metselwerk Terca Belcanto 210mm_gen_ad:5444488",
+                "b_name": "WI_subvak:glas 2:5806556",
+                "type": "pierce",
+                "p1": [
+                    73.6108665439762,
+                    62.888893218950386,
+                    15.61976945735938
+                ],
+                "p2": [
+                    73.6116663441777,
+                    62.88949612462608,
+                    15.046
+                ],
+                "distance": 0.02400000000000091
+            },
+            "0BHWhO5117VRXo0GqVoHhH-1gHdqwaMb49A7_LDugCNvS": {
+                "a_global_id": "0BHWhO5117VRXo0GqVoHhH",
+                "b_global_id": "1gHdqwaMb49A7_LDugCNvS",
+                "a_ifc_class": "IfcWallStandardCase",
+                "b_ifc_class": "IfcWindow",
+                "a_name": "Basic Wall:21_WA_metselwerk Terca Belcanto 210mm_gen_ad:5420611",
+                "b_name": "WI_subvak:glas 2:5806567",
+                "type": "pierce",
+                "p1": [
+                    73.6108665439762,
+                    62.888893218938954,
+                    18.619769460562154
+                ],
+                "p2": [
+                    73.61166634418217,
+                    62.889496124618006,
+                    18.046
+                ],
+                "distance": 0.02400000000000091
+            },
+            "1mX4uEd$n4B8FjrAIzjuTI-1gHdqwaMb49A7_LDugCNvc": {
+                "a_global_id": "1mX4uEd$n4B8FjrAIzjuTI",
+                "b_global_id": "1gHdqwaMb49A7_LDugCNvc",
+                "a_ifc_class": "IfcWallStandardCase",
+                "b_ifc_class": "IfcWindow",
+                "a_name": "Basic Wall:21_WA_metselwerk Terca Belcanto 210mm_gen_ad:5444488",
+                "b_name": "WI_subvak:glas 2:5806557",
+                "type": "pierce",
+                "p1": [
+                    73.61186149577873,
+                    62.88964323387617,
+                    14.905999999999988
+                ],
+                "p2": [
+                    73.61288046592398,
+                    62.89041135431772,
+                    14.175
+                ],
+                "distance": 0.02400000000000091
+            },
+            "0BHWhO5117VRXo0GqVoHu_-1gHdqwaMb49A7_LDugCNud": {
+                "a_global_id": "0BHWhO5117VRXo0GqVoHu_",
+                "b_global_id": "1gHdqwaMb49A7_LDugCNud",
+                "a_ifc_class": "IfcWallStandardCase",
+                "b_ifc_class": "IfcWindow",
+                "a_name": "Basic Wall:21_WA_metselwerk Terca Belcanto 210mm_gen_ad:5419692",
+                "b_name": "WI_subvak:glas 2:5806492",
+                "type": "pierce",
+                "p1": [
+                    73.61186149577873,
+                    62.88964323387617,
+                    11.905999999999986
+                ],
+                "p2": [
+                    73.61288046592398,
+                    62.89041135431772,
+                    11.175
+                ],
+                "distance": 0.02400000000000091
+            },
+            "0BHWhO5117VRXo0GqVoHu_-1gHdqwaMb49A7_LDugCNuW": {
+                "a_global_id": "0BHWhO5117VRXo0GqVoHu_",
+                "b_global_id": "1gHdqwaMb49A7_LDugCNuW",
+                "a_ifc_class": "IfcWallStandardCase",
+                "b_ifc_class": "IfcWindow",
+                "a_name": "Basic Wall:21_WA_metselwerk Terca Belcanto 210mm_gen_ad:5419692",
+                "b_name": "WI_subvak:glas 2:5806491",
+                "type": "pierce",
+                "p1": [
+                    73.6108665439762,
+                    62.888893218950386,
+                    12.619769457359379
+                ],
+                "p2": [
+                    73.6116663441777,
+                    62.88949612462608,
+                    12.046
+                ],
+                "distance": 0.02400000000000091
+            },
+            "0BHWhO5117VRXo0GqVoHur-1gHdqwaMb49A7_LDugCNP_": {
+                "a_global_id": "0BHWhO5117VRXo0GqVoHur",
+                "b_global_id": "1gHdqwaMb49A7_LDugCNP_",
+                "a_ifc_class": "IfcWallStandardCase",
+                "b_ifc_class": "IfcWindow",
+                "a_name": "Basic Wall:21_WA_metselwerk Terca Belcanto 210mm_gen_ad:5419687",
+                "b_name": "WI_subvak:glas 2:5804485",
+                "type": "pierce",
+                "p1": [
+                    73.6108665439762,
+                    62.888893218950386,
+                    9.61976945735938
+                ],
+                "p2": [
+                    73.6116663441777,
+                    62.88949612462608,
+                    9.046
+                ],
+                "distance": 0.02400000000000091
+            },
+            "0BHWhO5117VRXo0GqVoHur-1gHdqwaMb49A7_LDugCNPz": {
+                "a_global_id": "0BHWhO5117VRXo0GqVoHur",
+                "b_global_id": "1gHdqwaMb49A7_LDugCNPz",
+                "a_ifc_class": "IfcWallStandardCase",
+                "b_ifc_class": "IfcWindow",
+                "a_name": "Basic Wall:21_WA_metselwerk Terca Belcanto 210mm_gen_ad:5419687",
+                "b_name": "WI_subvak:glas 2:5804486",
+                "type": "pierce",
+                "p1": [
+                    73.61186149577873,
+                    62.88964323387617,
+                    8.905999999999986
+                ],
+                "p2": [
+                    73.61288046592398,
+                    62.89041135431772,
+                    8.175
+                ],
+                "distance": 0.02400000000000091
+            },
+            "3KMtOKXL182eE4VqqTjVu3-3eVj$fzRXFjvC3$XL$qZlS": {
+                "a_global_id": "3KMtOKXL182eE4VqqTjVu3",
+                "b_global_id": "3eVj$fzRXFjvC3$XL$qZlS",
+                "a_ifc_class": "IfcSlab",
+                "b_ifc_class": "IfcWindow",
+                "a_name": "Basic Roof:27_RO_PIR isolatie bitumen 105mm:5547256",
+                "b_name": "rht1015:RHT1015:5838817",
+                "type": "protrusion",
+                "p1": [
+                    73.93786654397339,
+                    67.96813448123527,
+                    20.265
+                ],
+                "p2": [
+                    73.93786654397337,
+                    67.96813448123527,
+                    20.442
+                ],
+                "distance": 0.17699999999999957
+            },
+            "1mwAcmrGXAefXMDnqkfZuJ-1gHdqwaMb49A7_LDugCNVJ": {
+                "a_global_id": "1mwAcmrGXAefXMDnqkfZuJ",
+                "b_global_id": "1gHdqwaMb49A7_LDugCNVJ",
+                "a_ifc_class": "IfcWallStandardCase",
+                "b_ifc_class": "IfcWindow",
+                "a_name": "Basic Wall:21_WA_metselwerk Terca Belcanto 210mm_gen_ad:5506788",
+                "b_name": "WI_subvak:glas 2:5804136",
+                "type": "pierce",
+                "p1": [
+                    73.6118614957759,
+                    62.88964323387922,
+                    5.905999999999986
+                ],
+                "p2": [
+                    73.61288046592112,
+                    62.89041135432074,
+                    5.175
+                ],
+                "distance": 0.02400000000000091
+            },
+            "1mwAcmrGXAefXMDnqkfZuJ-1gHdqwaMb49A7_LDugCNVS": {
+                "a_global_id": "1mwAcmrGXAefXMDnqkfZuJ",
+                "b_global_id": "1gHdqwaMb49A7_LDugCNVS",
+                "a_ifc_class": "IfcWallStandardCase",
+                "b_ifc_class": "IfcWindow",
+                "a_name": "Basic Wall:21_WA_metselwerk Terca Belcanto 210mm_gen_ad:5506788",
+                "b_name": "WI_subvak:glas 2:5804135",
+                "type": "pierce",
+                "p1": [
+                    73.6108665439762,
+                    62.888893218955566,
+                    6.619769455355087
+                ],
+                "p2": [
+                    73.6116663441749,
+                    62.88949612462913,
+                    6.046000000000001
+                ],
+                "distance": 0.02400000000000091
+            }
+        }
+    }
+]
